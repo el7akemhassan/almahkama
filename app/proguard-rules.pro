@@ -1,0 +1,2 @@
+-keep class com.thecourt.game.data.local.** { *; }
+-keep class dagger.hilt.** { *; }
